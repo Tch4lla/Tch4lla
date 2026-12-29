@@ -39,8 +39,6 @@
           <br>
           <p align="center"> Developed with - <strong> React, TypeScript, Tailwind, Appwrite</strong><p>
             <p align="center">
-              <a href="https://github.com/Tch4lla/Eatable2024" target="_blank">
-              <img src="https://img.shields.io/badge/Code-lightgrey?style=for-the-badge&logo=github"/>
               <a href="https://eatsharelove.net/" target="_blank">
               <img src="https://img.shields.io/badge/-website-green?style=for-the-badge&color=005da8"/>
               </a>  
@@ -49,45 +47,24 @@
         </td>
     </tr>
     <tr>
-        <td width="50%">
-          <h3 align="center">Osaka Subaru Stargazers</h3>
+      <td colspan="2">
+          <h3 align="center">Folder Lock</h3>
           <p align="center">
-            <img src="https://media.giphy.com/media/RNxI88WtHRLGR7zDyP/giphy.gif" alt="project example" width="100%"/>
-            <p align="center">
-              Users can select a date between June 16th 1965 and the current date to view NASA's photo of the day
-            </p>
+            <img src="https://raw.githubusercontent.com/Tch4lla/folder-lock/main/screenshots/right-click-menu.png" alt="Right-click menu with Lock folder highlighted" width="35%" align="middle"/>
+            <img src="https://raw.githubusercontent.com/Tch4lla/folder-lock/main/screenshots/lock.png" alt="Lock folder window asking for a new password" width="55%" align="middle"/>
+          </p>
+          <p align="center">
+            Windows app that adds "Lock folder" to the right-click menu. It encrypts the folder into a single file that opens only with a password or a personal recovery key
+          </p>
           <br>
-          <p align="center"> Developed with - <strong> HTML5, Javascript, CSS, NASA APOD Api</strong><p>
+          <p align="center"> Developed with - <strong> C#, .NET Framework, Windows Forms, PowerShell</strong></p>
           <p align="center">
-          <a href="https://github.com/Tch4lla/Osaka_Subaru" target="_blank">
-          <img src="https://img.shields.io/badge/Code-lightgrey?style=for-the-badge&logo=github"/>
-          </a>  
-          <a href="https://osakasubaru.netlify.app/" target="_blank">
-          <img src="https://img.shields.io/badge/-website-green?style=for-the-badge&color=005da8"/>
-          </a>
-          </p>
-          </p>
-        </td>
-        <td width="50%">
-          <h3 align="center">Izzit Vegan</h3>
-          <p align="center">
-            <a href"https://izzit.netlify.app/"><img src="https://media.giphy.com/media/eRGBx0qZUT00PrKfDT/giphy.gif" alt="project example"/></a>
-            <p align="center">
-             Users can enter an EAN or UPC barcode. A table of ingredients and whether the ingredients is vegan is returned
-            </p>
-            <br>
-            <p align="center">Developed with - <strong> HTML5, Javascript, CSS, Open Food Facts Api</strong><p>
-            <p align="center">
-            <a href="https://github.com/Tch4lla/Izzit_vegan" target="_blank">
+            <a href="https://github.com/Tch4lla/folder-lock" target="_blank">
             <img src="https://img.shields.io/badge/Code-lightgrey?style=for-the-badge&logo=github"/>
-            </a>  
-            <a href="https://izzit.netlify.app/" target="_blank">
-            <img src="https://img.shields.io/badge/-website-green?style=for-the-badge&color=005da8"/>
             </a>
-            </p>
-            </p>
-        </td>
-      </tr>
+          </p>
+      </td>
+    </tr>
   </table>
 </div>
 
