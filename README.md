@@ -77,10 +77,10 @@
 <img src="http://github-readme-streak-stats.herokuapp.com?user=Tch4lla&hide_border=true&background=FFFFFF00&fire=0AA9FF&currStreakLabel=0AA9FF&ring=006fc9&currStreakNum=00AEFF&sideNums=0AA9FF&sideLabels=0AA9FF&dates=999c9e&stroke=E0E0E04E">
 </td>
 <td width="50%">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Tch4lla&bg_color=FFFFFF00&hide_border=true&text_color=005da8&title_color=1288ff&include_all_commits=true&count_private=true">
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tch4lla&theme=transparent&title_color=1288ff&text_color=0aa9ff&icon_color=1288ff" alt="GitHub stats">
 </table>
 </div>
-<img src="https://activity-graph.herokuapp.com/graph?username=Tch4lla&bg_color=FFFFFF00&color=0aa9ff&line=1288ff&point=26acff&hide_border=true&title_color=">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tch4lla&bg_color=FFFFFF00&color=0aa9ff&line=1288ff&point=26acff&hide_border=true" alt="GitHub contribution graph">
 
 
 
